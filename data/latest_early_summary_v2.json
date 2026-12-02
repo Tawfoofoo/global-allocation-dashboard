@@ -1,6 +1,6 @@
 {
-  "asof": "2026-11-30",
-  "generated_utc": "2026-12-01T12:05:52.105635+00:00",
+  "asof": "2026-12-02",
+  "generated_utc": "2026-12-02T18:26:31.082953+00:00",
   "mode": "SHADOW_ONLY_NO_ORDERS_NO_LINE",
   "country_universe": [
     "SPY",
@@ -17,20 +17,18 @@
   ],
   "bitcoin_proxy": "IBIT",
   "signal_counts": {
-    "Neutral": 17,
-    "Weak / Downtrend": 10,
-    "Early Watch": 2,
-    "Confirmed Leader": 2
+    "Neutral": 16,
+    "Weak / Downtrend": 11,
+    "Early Watch": 3,
+    "Early Entry": 1
   },
   "insufficient_data": [],
-  "event_count": 0,
+  "event_count": 3,
   "hybrid_status_counts": {
-    "Weak / Downtrend": 16,
-    "Early Watch": 12,
-    "Confirmed Leader": 2,
-    "Neutral": 1
+    "Weak / Downtrend": 17,
+    "Early Watch": 11,
+    "Neutral": 2,
+    "Early Entry": 1
   },
-  "qualified_countries": [
-    "INDA"
-  ]
+  "qualified_countries": []
 }
