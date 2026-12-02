@@ -1,1 +1,4 @@
 Group,Ticker,Previous,Current,Event
+Asset,TLT,Early Watch,Weak / Downtrend,Failed Reversal
+Asset,IEF,Early Watch,Weak / Downtrend,Failed Reversal
+Sector,XLC,Confirmed Leader,Early Entry,New Early Entry
