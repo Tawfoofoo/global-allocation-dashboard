@@ -1,6 +1,6 @@
 {
   "asof": "2026-12-03",
-  "generated_utc": "2026-12-03T22:16:31.613861+00:00",
+  "generated_utc": "2026-12-04T11:38:57.029343+00:00",
   "mode": "SHADOW_ONLY_NO_ORDERS_NO_LINE",
   "country_universe": [
     "SPY",
@@ -24,7 +24,7 @@
     "Early Entry": 1
   },
   "insufficient_data": [],
-  "event_count": 1,
+  "event_count": 0,
   "hybrid_status_counts": {
     "Weak / Downtrend": 15,
     "Early Watch": 8,
