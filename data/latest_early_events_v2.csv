@@ -1,2 +1,6 @@
 Group,Ticker,Previous,Current,Event
-Country,EEM,Early Watch,Neutral,Failed Reversal
+Asset,VXUS,Early Watch,Weak / Downtrend,Failed Reversal
+Asset,VNQ,Neutral,Early Entry,New Early Entry
+Country,EWJ,Early Watch,Neutral,Failed Reversal
+Sector,XLE,Early Watch,Neutral,Failed Reversal
+Sector,XLI,Early Watch,Neutral,Failed Reversal
