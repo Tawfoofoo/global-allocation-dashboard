@@ -1,32 +1,32 @@
 Group,Ticker,AsOf,Signal,SignalScore,ShortReturn5,ShortReturn20,MediumReturn60,RelativeStrength20,RelativeStrength60,HybridScore,HybridStatus,MissingChecks
-Asset,SPY,2026-12-15,Weak / Downtrend,0,-0.041063829751378345,-0.06126768190385801,-0.10198449872737558,-0.06402885494365218,-0.10999997980516907,0,Weak / Downtrend,5d positive; 20d positive; 20d RS positive; 60d positive; 60d RS positive; EMA20 rising
-Asset,VXUS,2026-12-15,Weak / Downtrend,0,-0.040607899673650416,-0.04901841369820659,-0.11623642806023848,-0.05181561655020028,-0.12412469967480144,0,Weak / Downtrend,5d positive; 20d positive; 20d RS positive; 60d positive; 60d RS positive; EMA20 rising
-Asset,TLT,2026-12-15,Early Entry,80,0.021305070719022545,0.03831106985325694,0.01590913339588651,0.0352569973794199,0.006841360708274236,100,Early Entry,None
-Asset,IEF,2026-12-15,Confirmed Leader,95,0.012875515941252802,0.023364420575857414,0.020099668827553208,0.020354311950099735,0.010994492378635368,100,Confirmed Leader,None
-Asset,BIL,2026-12-15,Neutral,65,0.0006844432840098502,0.00295006214067417,0.009006158310017609,0.0,0.0,60,Neutral,20d RS positive; 60d RS positive
-Asset,GLD,2026-12-15,Weak / Downtrend,15,-0.016874066832090917,-0.04005037696252689,-0.14956822813586157,-0.042873958262111156,-0.15715898772260728,0,Weak / Downtrend,5d positive; 20d positive; 20d RS positive; 60d positive; 60d RS positive; EMA20 rising
-Asset,DBC,2026-12-15,Weak / Downtrend,15,-0.03977661164497648,-0.06231405715311855,-0.12937390494308865,-0.06507215240058362,-0.13714491444222576,0,Weak / Downtrend,5d positive; 20d positive; 20d RS positive; 60d positive; 60d RS positive; EMA20 rising
-Asset,VNQ,2026-12-15,Weak / Downtrend,10,-0.010215817302365982,-0.013301531373158593,0.02093077378867858,-0.016203791322516814,0.011818179086868552,35,Weak / Downtrend,5d positive; 20d positive; 20d RS positive; EMA20 rising
-Asset,IBIT,2026-12-15,Weak / Downtrend,0,-0.053445044527177465,-0.3091872714577494,-0.4814323243026736,-0.31121921756722826,-0.48606094083124884,0,Weak / Downtrend,5d positive; 20d positive; 20d RS positive; 60d positive; 60d RS positive; EMA20 rising
-Country,SPY,2026-12-15,Weak / Downtrend,0,-0.041063829751378345,-0.06126768190385801,-0.10198449872737558,-0.007044826265939386,0.0030666494453182036,20,Weak / Downtrend,5d positive; 20d positive; 20d RS positive; 60d positive; EMA20 rising
-Country,VGK,2026-12-15,Weak / Downtrend,15,-0.04350575132569201,-0.057303477015929305,-0.06997977663245669,-0.002851641822056772,0.038815330077984544,20,Weak / Downtrend,5d positive; 20d positive; 20d RS positive; 60d positive; EMA20 rising
-Country,EWJ,2026-12-15,Neutral,30,-0.045877297381709314,-0.0480010773707229,-0.12681602138598125,0.006988081044396743,-0.024669700538056394,20,Weak / Downtrend,5d positive; 20d positive; 60d positive; 60d RS positive; EMA20 rising
-Country,MCHI,2026-12-15,Weak / Downtrend,15,-0.024333426830818627,-0.05993881085501873,-0.1461110998083044,-0.00563919725143347,-0.04622194505547994,0,Weak / Downtrend,5d positive; 20d positive; 20d RS positive; 60d positive; 60d RS positive; EMA20 rising
-Country,EWY,2026-12-15,Weak / Downtrend,0,-0.17934893194723722,-0.119370213749314,-0.3642947892155953,-0.0685034641447354,-0.28992907704511894,0,Weak / Downtrend,5d positive; 20d positive; 20d RS positive; 60d positive; 60d RS positive; EMA20 rising
-Country,INDA,2026-12-15,Neutral,65,0.0009393056075619466,0.03335914197428336,0.09855667586179129,0.0930478120000835,0.22706741979495626,100,Early Watch,None
-Country,THD,2026-12-15,Neutral,30,-0.03813679686856697,-0.05424632845995925,-0.13171855724397485,0.00038209309577430517,-0.03014574210960408,20,Weak / Downtrend,5d positive; 20d positive; 60d positive; 60d RS positive; EMA20 rising
-Country,EEM,2026-12-15,Weak / Downtrend,0,-0.055973925805507085,-0.06350820007695468,-0.19875054396705893,-0.00941476077115977,-0.10501922729187674,0,Weak / Downtrend,5d positive; 20d positive; 20d RS positive; 60d positive; 60d RS positive; EMA20 rising
-Country,EWT,2026-12-15,Weak / Downtrend,0,-0.16596930064327575,-0.20969163299118132,-0.3794534545574021,-0.16404200991154905,-0.30686102491564116,0,Weak / Downtrend,5d positive; 20d positive; 20d RS positive; 60d positive; 60d RS positive; EMA20 rising
-Country,EWZ,2026-12-15,Weak / Downtrend,0,-0.06290744087281464,-0.07018111484280565,-0.24481218202088173,-0.01647311501433335,-0.1564692221807562,0,Weak / Downtrend,5d positive; 20d positive; 20d RS positive; 60d positive; 60d RS positive; EMA20 rising
-Country,VNM,2026-12-15,Neutral,15,0.006935725897399436,-0.04997020973233468,-0.08271106220585911,0.004905208079934331,0.024594720361173605,55,Early Watch,20d positive; 60d positive; EMA20 rising
-Sector,XLK,2026-12-15,Weak / Downtrend,15,-0.03531747318283418,-0.06582237661296919,-0.21008419155046054,-0.004851963250129265,-0.12037619915234343,0,Weak / Downtrend,5d positive; 20d positive; 20d RS positive; 60d positive; 60d RS positive; EMA20 rising
-Sector,XLF,2026-12-15,Weak / Downtrend,0,-0.06058181950573782,-0.08980746728625011,-0.052683356251087554,-0.030402474520398015,0.0549001018428088,20,Weak / Downtrend,5d positive; 20d positive; 20d RS positive; 60d positive; EMA20 rising
-Sector,XLE,2026-12-15,Weak / Downtrend,15,-0.08601338748101095,-0.10079443812454891,-0.08308674607051358,-0.04210652542660487,0.02104390473224682,20,Weak / Downtrend,5d positive; 20d positive; 20d RS positive; 60d positive; EMA20 rising
-Sector,XLV,2026-12-15,Weak / Downtrend,25,-0.0475418841792824,-0.06163509436928938,0.04313359435454589,-0.0003913921555150912,0.1615986504422997,35,Weak / Downtrend,5d positive; 20d positive; 20d RS positive; EMA20 rising
-Sector,XLI,2026-12-15,Neutral,30,-0.03639747657679415,-0.02994088255596039,-0.054594652385871245,0.03337138686290464,0.05277174645019578,40,Neutral,5d positive; 20d positive; 60d positive; EMA20 rising
-Sector,XLY,2026-12-15,Neutral,15,-0.02116224341042716,-0.02911555139212396,0.022097439662830176,0.03425058442319573,0.13817349278978242,55,Neutral,5d positive; 20d positive; EMA20 rising
-Sector,XLP,2026-12-15,Neutral,40,-0.03772560441466377,-0.04416842770287577,0.08044438616434602,0.018215261018882822,0.2031466991752282,55,Neutral,5d positive; 20d positive; EMA20 rising
-Sector,XLU,2026-12-15,Neutral,25,-0.0377401985317779,-0.04646417240910328,0.03467781241277734,0.015769681313175576,0.15218257474005914,55,Neutral,5d positive; 20d positive; EMA20 rising
-Sector,XLB,2026-12-15,Neutral,30,-0.051046363305850995,-0.057314954205846314,-0.023938818117594574,0.004210708017412523,0.08690905724809705,40,Neutral,5d positive; 20d positive; 60d positive; EMA20 rising
-Sector,XLRE,2026-12-15,Neutral,40,-0.009757211439833102,-0.013785324527718967,0.024653656569586735,0.05058136005420466,0.14102001036451695,55,Neutral,5d positive; 20d positive; EMA20 rising
-Sector,XLC,2026-12-15,Neutral,65,-0.02357515063054627,0.021671994458154042,-0.04893244325725077,0.08835285071491228,0.059076992986136556,70,Neutral,5d positive; 60d positive
+Asset,SPY,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Asset,VXUS,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Asset,TLT,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Asset,IEF,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Asset,BIL,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Asset,GLD,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Asset,DBC,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Asset,VNQ,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Asset,IBIT,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Country,SPY,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Country,VGK,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Country,EWJ,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Country,MCHI,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Country,EWY,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Country,INDA,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Country,THD,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Country,EEM,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Country,EWT,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Country,EWZ,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Country,VNM,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Sector,XLK,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Sector,XLF,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Sector,XLE,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Sector,XLV,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Sector,XLI,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Sector,XLY,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Sector,XLP,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Sector,XLU,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Sector,XLB,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Sector,XLRE,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
+Sector,XLC,2026-12-15,Insufficient Data,,,,,,,,Insufficient Data,252 valid prices or early signal missing
