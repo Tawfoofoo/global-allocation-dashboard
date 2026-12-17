@@ -1,6 +1,6 @@
 {
-  "asof": "2026-12-15",
-  "generated_utc": "2026-12-16T10:19:00.713746+00:00",
+  "asof": "2026-12-16",
+  "generated_utc": "2026-12-17T03:27:47.140510+00:00",
   "mode": "SHADOW_ONLY_NO_ORDERS_NO_LINE",
   "country_universe": [
     "SPY",
@@ -17,137 +17,16 @@
   ],
   "bitcoin_proxy": "IBIT",
   "signal_counts": {
-    "Insufficient Data": 31
+    "Neutral": 17,
+    "Weak / Downtrend": 12,
+    "Early Entry": 2
   },
-  "insufficient_data": [
-    {
-      "Group": "Asset",
-      "Ticker": "SPY"
-    },
-    {
-      "Group": "Asset",
-      "Ticker": "VXUS"
-    },
-    {
-      "Group": "Asset",
-      "Ticker": "TLT"
-    },
-    {
-      "Group": "Asset",
-      "Ticker": "IEF"
-    },
-    {
-      "Group": "Asset",
-      "Ticker": "BIL"
-    },
-    {
-      "Group": "Asset",
-      "Ticker": "GLD"
-    },
-    {
-      "Group": "Asset",
-      "Ticker": "DBC"
-    },
-    {
-      "Group": "Asset",
-      "Ticker": "VNQ"
-    },
-    {
-      "Group": "Asset",
-      "Ticker": "IBIT"
-    },
-    {
-      "Group": "Country",
-      "Ticker": "SPY"
-    },
-    {
-      "Group": "Country",
-      "Ticker": "VGK"
-    },
-    {
-      "Group": "Country",
-      "Ticker": "EWJ"
-    },
-    {
-      "Group": "Country",
-      "Ticker": "MCHI"
-    },
-    {
-      "Group": "Country",
-      "Ticker": "EWY"
-    },
-    {
-      "Group": "Country",
-      "Ticker": "INDA"
-    },
-    {
-      "Group": "Country",
-      "Ticker": "THD"
-    },
-    {
-      "Group": "Country",
-      "Ticker": "EEM"
-    },
-    {
-      "Group": "Country",
-      "Ticker": "EWT"
-    },
-    {
-      "Group": "Country",
-      "Ticker": "EWZ"
-    },
-    {
-      "Group": "Country",
-      "Ticker": "VNM"
-    },
-    {
-      "Group": "Sector",
-      "Ticker": "XLK"
-    },
-    {
-      "Group": "Sector",
-      "Ticker": "XLF"
-    },
-    {
-      "Group": "Sector",
-      "Ticker": "XLE"
-    },
-    {
-      "Group": "Sector",
-      "Ticker": "XLV"
-    },
-    {
-      "Group": "Sector",
-      "Ticker": "XLI"
-    },
-    {
-      "Group": "Sector",
-      "Ticker": "XLY"
-    },
-    {
-      "Group": "Sector",
-      "Ticker": "XLP"
-    },
-    {
-      "Group": "Sector",
-      "Ticker": "XLU"
-    },
-    {
-      "Group": "Sector",
-      "Ticker": "XLB"
-    },
-    {
-      "Group": "Sector",
-      "Ticker": "XLRE"
-    },
-    {
-      "Group": "Sector",
-      "Ticker": "XLC"
-    }
-  ],
-  "event_count": 0,
+  "insufficient_data": [],
+  "event_count": 2,
   "hybrid_status_counts": {
-    "Insufficient Data": 31
+    "Weak / Downtrend": 18,
+    "Neutral": 11,
+    "Early Entry": 2
   },
   "qualified_countries": []
 }
