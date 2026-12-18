@@ -1,8 +1,8 @@
 {
-  "asof": "2026-12-16",
+  "asof": "2026-12-17",
   "rotation_asof": "2026-12-16",
-  "rotation_lag_sessions": 0,
-  "generated_utc": "2026-12-17T07:00:09.416619+00:00",
+  "rotation_lag_sessions": 1,
+  "generated_utc": "2026-12-18T06:24:01.375634+00:00",
   "regime": "Risk-off",
   "target": {
     "VT": 37,
@@ -13,16 +13,16 @@
   },
   "target_risk": {
     "status": "measured",
-    "start": "2025-12-16",
-    "end": "2026-12-16",
-    "annual_volatility_pct": 9.049243715489212,
-    "max_drawdown_pct": -7.863273006596061,
+    "start": "2025-12-17",
+    "end": "2026-12-17",
+    "annual_volatility_pct": 9.100073217966116,
+    "max_drawdown_pct": -7.863271675849903,
     "variance_share_pct": {
-      "VT": 60.3163433489186,
-      "BND": 5.0442026483047515,
-      "GLD": 34.94959827338834,
-      "BIL": -0.016753936521195566,
-      "DBC": -0.29339033409050846
+      "VT": 60.73616333915837,
+      "BND": 4.710610786364987,
+      "GLD": 34.78692409126122,
+      "BIL": -0.019981032607045743,
+      "DBC": -0.21371718417751628
     }
   },
   "signal_type": "PRICE_BASED_ROTATION",
@@ -30,7 +30,12 @@
   "data_quality": {
     "critical_prices_valid": true,
     "rotation_complete": true,
-    "missing_latest_prices": [],
+    "missing_latest_prices": [
+      "IBIT",
+      "INDA",
+      "XLC",
+      "XLRE"
+    ],
     "excluded_from_rotation": {}
   }
 }
