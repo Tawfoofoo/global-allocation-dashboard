@@ -1,8 +1,8 @@
 {
-  "asof": "2026-12-17",
-  "rotation_asof": "2026-12-16",
-  "rotation_lag_sessions": 1,
-  "generated_utc": "2026-12-18T06:24:01.375634+00:00",
+  "asof": "2026-12-18",
+  "rotation_asof": "2026-12-18",
+  "rotation_lag_sessions": 0,
+  "generated_utc": "2026-12-19T06:00:36.326485+00:00",
   "regime": "Risk-off",
   "target": {
     "VT": 37,
@@ -13,29 +13,105 @@
   },
   "target_risk": {
     "status": "measured",
-    "start": "2025-12-17",
-    "end": "2026-12-17",
-    "annual_volatility_pct": 9.100073217966116,
-    "max_drawdown_pct": -7.863271675849903,
+    "start": "2025-12-18",
+    "end": "2026-12-18",
+    "annual_volatility_pct": 9.096454967831043,
+    "max_drawdown_pct": -7.863267613575364,
     "variance_share_pct": {
-      "VT": 60.73616333915837,
-      "BND": 4.710610786364987,
-      "GLD": 34.78692409126122,
-      "BIL": -0.019981032607045743,
-      "DBC": -0.21371718417751628
+      "VT": 60.68659967350533,
+      "BND": 4.688531698325433,
+      "GLD": 34.84999996849134,
+      "BIL": -0.020664973367328032,
+      "DBC": -0.20446636695475243
     }
   },
   "signal_type": "PRICE_BASED_ROTATION",
   "observed_fund_flow": null,
+  "rotation_comparison_asof": "2026-12-17",
+  "rotation_weakening_changes": [
+    {
+      "group": "Sector",
+      "ticker": "XLV",
+      "score": 50.0,
+      "previous_score": 65.0,
+      "delta": -15.0,
+      "status": "Neutral",
+      "previous_status": "Improving"
+    },
+    {
+      "group": "Sector",
+      "ticker": "XLRE",
+      "score": 88.5,
+      "previous_score": 100.0,
+      "delta": -11.5,
+      "status": "Strong Leader",
+      "previous_status": "Strong Leader"
+    },
+    {
+      "group": "Country",
+      "ticker": "VGK",
+      "score": 55.35714285714286,
+      "previous_score": 66.78571428571428,
+      "delta": -11.428571428571416,
+      "status": "Neutral",
+      "previous_status": "Improving"
+    },
+    {
+      "group": "Country",
+      "ticker": "THD",
+      "score": 21.42857142857143,
+      "previous_score": 32.14285714285714,
+      "delta": -10.714285714285708,
+      "status": "Weakening",
+      "previous_status": "Weakening"
+    },
+    {
+      "group": "Sector",
+      "ticker": "XLF",
+      "score": 35.0,
+      "previous_score": 42.5,
+      "delta": -7.5,
+      "status": "Weakening",
+      "previous_status": "Neutral"
+    }
+  ],
   "data_quality": {
     "critical_prices_valid": true,
     "rotation_complete": true,
-    "missing_latest_prices": [
-      "IBIT",
-      "INDA",
-      "XLC",
-      "XLRE"
-    ],
+    "rotation_fresh": true,
+    "last_price_dates": {
+      "BIL": "2026-12-18",
+      "BND": "2026-12-18",
+      "DBC": "2026-12-18",
+      "EEM": "2026-12-18",
+      "EWJ": "2026-12-18",
+      "EWY": "2026-12-18",
+      "GLD": "2026-12-18",
+      "HYG": "2026-12-18",
+      "IBIT": "2026-12-18",
+      "IEF": "2026-12-18",
+      "INDA": "2026-12-18",
+      "MCHI": "2026-12-18",
+      "SPY": "2026-12-18",
+      "THD": "2026-12-18",
+      "TLT": "2026-12-18",
+      "VGK": "2026-12-18",
+      "VNQ": "2026-12-18",
+      "VT": "2026-12-18",
+      "VXUS": "2026-12-18",
+      "XLB": "2026-12-18",
+      "XLC": "2026-12-18",
+      "XLE": "2026-12-18",
+      "XLF": "2026-12-18",
+      "XLI": "2026-12-18",
+      "XLK": "2026-12-18",
+      "XLP": "2026-12-18",
+      "XLRE": "2026-12-18",
+      "XLU": "2026-12-18",
+      "XLV": "2026-12-18",
+      "XLY": "2026-12-18"
+    },
+    "missing_latest_prices": [],
     "excluded_from_rotation": {}
   }
 }
