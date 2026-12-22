@@ -1,32 +1,32 @@
 Group,Ticker,AsOf,Signal,SignalScore,Return20,RelativeStrength20,EMA20,EMA50,VolumeRatio20,Reasons
-Asset,SPY,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Asset,VXUS,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Asset,TLT,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Asset,IEF,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Asset,BIL,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Asset,GLD,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Asset,DBC,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Asset,VNQ,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Asset,IBIT,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Country,SPY,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Country,VGK,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Country,EWJ,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Country,MCHI,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Country,EWY,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Country,INDA,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Country,THD,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Country,EEM,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Country,EWT,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Country,EWZ,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Country,VNM,2026-12-18,Weak / Downtrend,15.0,-0.028082973628866026,-0.03509834261303668,16.15636040840393,16.498069408594723,0.5855173857147128,improving relative strength
-Sector,XLK,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Sector,XLF,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Sector,XLE,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Sector,XLV,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Sector,XLI,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Sector,XLY,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Sector,XLP,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Sector,XLU,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Sector,XLB,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Sector,XLRE,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
-Sector,XLC,2026-12-18,Insufficient Data,,,,,,,Missing or invalid price history
+Asset,SPY,2026-12-21,Neutral,60,0.06386519307962923,0.060534159387771735,718.8100345476365,732.249447866115,0.7875728114881045,positive 20d momentum; improving relative strength; positive relative strength; above EMA20
+Asset,VXUS,2026-12-21,Neutral,65,0.04975713360990697,0.04647027320403163,77.57218969915296,79.22024182813885,1.7072056112677214,positive 20d momentum; improving relative strength; positive relative strength; above EMA20; volume confirmation
+Asset,TLT,2026-12-21,Weak / Downtrend,35,-0.010112058021791381,-0.013211463949668323,80.59248422148322,80.26104554126624,0.7621998544963932,improving relative strength; rising EMA20; higher low
+Asset,IEF,2026-12-21,Weak / Downtrend,35,-0.0031787851405647993,-0.006299899613577353,90.88690141171317,90.5531793374218,0.6907884066779229,improving relative strength; rising EMA20; higher low
+Asset,BIL,2026-12-21,Neutral,70,0.003140901839296273,0.0,91.44901360426569,91.24259985828029,1.6673657086315847,positive 20d momentum; above EMA20; rising EMA20; higher low; 20d breakout; volume confirmation
+Asset,GLD,2026-12-21,Neutral,45,0.02607864947214522,0.022865927997544278,340.31227323449866,352.6401075455667,0.6918693689926962,positive 20d momentum; improving relative strength; positive relative strength
+Asset,DBC,2026-12-21,Weak / Downtrend,15,-0.02933153544689071,-0.0323707638943318,29.366099890251892,30.32564756017047,0.5933724963829379,improving relative strength
+Asset,VNQ,2026-12-21,Early Entry,80,0.039728832132015945,0.036473371014614564,94.58978826163856,94.0488984959628,0.9236259473018505,positive 20d momentum; improving relative strength; positive relative strength; above EMA20; rising EMA20; higher low
+Asset,IBIT,2026-12-21,Weak / Downtrend,15,-0.23470623538946134,-0.2371024217960368,29.18923035580486,34.727342604245706,0.7007645199949152,improving relative strength
+Country,SPY,2026-12-21,Neutral,60,0.06386519307962923,0.01241771929735691,718.8100345476365,732.249447866115,0.7875728114881045,positive 20d momentum; improving relative strength; positive relative strength; above EMA20
+Country,VGK,2026-12-21,Neutral,15,0.011257720594414877,-0.03764570758974939,84.65493740159671,86.02129222068082,1.1772399316432007,positive 20d momentum
+Country,EWJ,2026-12-21,Neutral,45,0.0763863670899616,0.02433338165469956,88.36629515485147,90.22299438078647,0.5899387003431567,positive 20d momentum; positive relative strength; above EMA20
+Country,MCHI,2026-12-21,Neutral,45,0.02962651861863086,-0.0201652065611585,46.71468859624005,48.089772261274526,0.7085420499863545,positive 20d momentum; improving relative strength; above EMA20
+Country,EWY,2026-12-21,Neutral,60,0.16839370915666008,0.11189133920393801,126.47154373370799,131.75809924081767,0.5638581170302805,positive 20d momentum; improving relative strength; positive relative strength; above EMA20
+Country,INDA,2026-12-21,Neutral,35,-0.004914974078087164,-0.053036306663518995,52.60068323824893,51.28128914491761,0.7485008869004445,above EMA20; rising EMA20; higher low
+Country,THD,2026-12-21,Neutral,15,0.01690618867623961,-0.032270393865675984,64.76945723569715,66.37287143530845,0.3626982320358145,positive 20d momentum
+Country,EEM,2026-12-21,Neutral,60,0.08373241682616239,0.03132418365494183,57.34024861929579,59.18745936374265,0.544858033893581,positive 20d momentum; improving relative strength; positive relative strength; above EMA20
+Country,EWT,2026-12-21,Neutral,60,0.16632015252843635,0.10991805773365781,78.871998595504,84.20074979002547,0.52581819089101,positive 20d momentum; improving relative strength; positive relative strength; above EMA20
+Country,EWZ,2026-12-21,Neutral,60,0.09115642170418625,0.03838917096306482,29.946813813800436,31.66503102507113,0.5681330959275093,positive 20d momentum; improving relative strength; positive relative strength; above EMA20
+Country,VNM,2026-12-21,Weak / Downtrend,0,-0.04263302918342293,-0.08893035374248737,15.870079389690344,16.22846942367357,0.7587890117879212,No positive checks
+Sector,XLK,2026-12-21,Confirmed Leader,85,0.13312449964935724,0.06510158149759482,161.87416503193768,168.44638442012746,0.6525619650921212,positive 20d momentum; improving relative strength; positive relative strength; above EMA20; rising EMA20; 20d breakout
+Sector,XLF,2026-12-21,Neutral,15,0.010884855386851022,-0.049799860017426756,55.05804494506101,55.599422399463194,0.8515446565923681,positive 20d momentum
+Sector,XLE,2026-12-21,Neutral,30,0.007337470658653089,-0.05313429068709563,60.37504676152953,61.76474890762517,0.9863579530406777,positive 20d momentum; above EMA20
+Sector,XLV,2026-12-21,Neutral,15,0.008671521759969547,-0.0518803243857312,179.71404058199755,178.84452820345612,0.7568395448784921,positive 20d momentum
+Sector,XLI,2026-12-21,Neutral,45,0.06989406430156397,0.005666950344039856,164.56951040295314,166.19932290287247,0.7554501156202813,positive 20d momentum; positive relative strength; above EMA20
+Sector,XLY,2026-12-21,Neutral,40,0.04759319213473634,-0.015295171842016453,116.54704274048447,116.27894682374443,0.7446473802187201,positive 20d momentum; above EMA20; higher low
+Sector,XLP,2026-12-21,Weak / Downtrend,10,-0.025635405185335025,-0.08412776247137288,88.87150706956979,88.19925967395696,0.8755902464651422,higher low
+Sector,XLU,2026-12-21,Neutral,30,0.011754652684401234,-0.048982277768088944,42.70462885998895,42.63188613034592,0.656704310877538,positive 20d momentum; above EMA20
+Sector,XLB,2026-12-21,Neutral,15,0.018895307088423463,-0.04227028601342708,49.64526552248579,50.263275967095566,0.7208870578460542,positive 20d momentum
+Sector,XLRE,2026-12-21,Neutral,65,0.04492818334320936,-0.01780019673507871,43.435869482536916,43.129934238853224,0.8527350602513686,positive 20d momentum; above EMA20; rising EMA20; higher low; 20d breakout
+Sector,XLC,2026-12-21,Confirmed Leader,100,0.15569555938659496,0.08631767154740655,109.48082167554833,108.42906768955376,1.5814615675880348,positive 20d momentum; improving relative strength; positive relative strength; above EMA20; rising EMA20; higher low; 20d breakout; volume confirmation
