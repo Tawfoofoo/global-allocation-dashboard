@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-21",
+  "asof": "2026-12-22",
   "data_quality": {
     "last_price_dates": {
       "BIL": "2026-12-21",
@@ -34,9 +34,41 @@
       "XLV": "2026-12-21",
       "XLY": "2026-12-21"
     },
-    "missing_latest_prices": []
+    "missing_latest_prices": [
+      "BIL",
+      "DBC",
+      "EEM",
+      "EWJ",
+      "EWT",
+      "EWY",
+      "EWZ",
+      "GLD",
+      "IBIT",
+      "IEF",
+      "INDA",
+      "MCHI",
+      "SPY",
+      "THD",
+      "TLT",
+      "VGK",
+      "VNM",
+      "VNQ",
+      "VT",
+      "VXUS",
+      "XLB",
+      "XLC",
+      "XLE",
+      "XLF",
+      "XLI",
+      "XLK",
+      "XLP",
+      "XLRE",
+      "XLU",
+      "XLV",
+      "XLY"
+    ]
   },
-  "generated_utc": "2026-12-22T04:05:42.318291+00:00",
+  "generated_utc": "2026-12-23T03:40:24.284245+00:00",
   "mode": "SHADOW_ONLY_NO_ORDERS_NO_LINE",
   "country_universe": [
     "SPY",
@@ -53,19 +85,137 @@
   ],
   "bitcoin_proxy": "IBIT",
   "signal_counts": {
-    "Neutral": 22,
-    "Weak / Downtrend": 6,
-    "Confirmed Leader": 2,
-    "Early Entry": 1
+    "Insufficient Data": 31
   },
-  "insufficient_data": [],
+  "insufficient_data": [
+    {
+      "Group": "Asset",
+      "Ticker": "SPY"
+    },
+    {
+      "Group": "Asset",
+      "Ticker": "VXUS"
+    },
+    {
+      "Group": "Asset",
+      "Ticker": "TLT"
+    },
+    {
+      "Group": "Asset",
+      "Ticker": "IEF"
+    },
+    {
+      "Group": "Asset",
+      "Ticker": "BIL"
+    },
+    {
+      "Group": "Asset",
+      "Ticker": "GLD"
+    },
+    {
+      "Group": "Asset",
+      "Ticker": "DBC"
+    },
+    {
+      "Group": "Asset",
+      "Ticker": "VNQ"
+    },
+    {
+      "Group": "Asset",
+      "Ticker": "IBIT"
+    },
+    {
+      "Group": "Country",
+      "Ticker": "SPY"
+    },
+    {
+      "Group": "Country",
+      "Ticker": "VGK"
+    },
+    {
+      "Group": "Country",
+      "Ticker": "EWJ"
+    },
+    {
+      "Group": "Country",
+      "Ticker": "MCHI"
+    },
+    {
+      "Group": "Country",
+      "Ticker": "EWY"
+    },
+    {
+      "Group": "Country",
+      "Ticker": "INDA"
+    },
+    {
+      "Group": "Country",
+      "Ticker": "THD"
+    },
+    {
+      "Group": "Country",
+      "Ticker": "EEM"
+    },
+    {
+      "Group": "Country",
+      "Ticker": "EWT"
+    },
+    {
+      "Group": "Country",
+      "Ticker": "EWZ"
+    },
+    {
+      "Group": "Country",
+      "Ticker": "VNM"
+    },
+    {
+      "Group": "Sector",
+      "Ticker": "XLK"
+    },
+    {
+      "Group": "Sector",
+      "Ticker": "XLF"
+    },
+    {
+      "Group": "Sector",
+      "Ticker": "XLE"
+    },
+    {
+      "Group": "Sector",
+      "Ticker": "XLV"
+    },
+    {
+      "Group": "Sector",
+      "Ticker": "XLI"
+    },
+    {
+      "Group": "Sector",
+      "Ticker": "XLY"
+    },
+    {
+      "Group": "Sector",
+      "Ticker": "XLP"
+    },
+    {
+      "Group": "Sector",
+      "Ticker": "XLU"
+    },
+    {
+      "Group": "Sector",
+      "Ticker": "XLB"
+    },
+    {
+      "Group": "Sector",
+      "Ticker": "XLRE"
+    },
+    {
+      "Group": "Sector",
+      "Ticker": "XLC"
+    }
+  ],
   "event_count": 0,
   "hybrid_status_counts": {
-    "Neutral": 13,
-    "Early Watch": 10,
-    "Weak / Downtrend": 6,
-    "Early Entry": 1,
-    "Confirmed Leader": 1
+    "Insufficient Data": 31
   },
   "qualified_countries": []
 }
