@@ -1,32 +1,32 @@
 Group,Ticker,AsOf,Signal,SignalScore,Return20,RelativeStrength20,EMA20,EMA50,VolumeRatio20,Reasons
-Asset,SPY,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Asset,VXUS,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Asset,TLT,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Asset,IEF,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Asset,BIL,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Asset,GLD,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Asset,DBC,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Asset,VNQ,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Asset,IBIT,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Country,SPY,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Country,VGK,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Country,EWJ,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Country,MCHI,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Country,EWY,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Country,INDA,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Country,THD,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Country,EEM,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Country,EWT,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Country,EWZ,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Country,VNM,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Sector,XLK,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Sector,XLF,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Sector,XLE,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Sector,XLV,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Sector,XLI,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Sector,XLY,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Sector,XLP,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Sector,XLU,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Sector,XLB,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Sector,XLRE,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
-Sector,XLC,2026-12-22,Insufficient Data,,,,,,,Missing or invalid price history
+Asset,SPY,2026-12-23,Early Watch,70.0,0.025118199332062385,0.021918927999023063,721.1508005399921,732.2019151707229,0.607992908383374,positive 20d momentum; improving relative strength; positive relative strength; above EMA20; rising EMA20
+Asset,VXUS,2026-12-23,Neutral,70.0,0.020118502335415123,0.0169348344589193,77.60721215172985,79.10792477355602,1.1808082782354425,positive 20d momentum; improving relative strength; positive relative strength; above EMA20; higher low
+Asset,TLT,2026-12-23,Weak / Downtrend,10.0,-0.01171137100725228,-0.01479570165474775,80.46418747539653,80.23213602952691,0.6493836484348413,higher low
+Asset,IEF,2026-12-23,Weak / Downtrend,10.0,-0.002740229527339766,-0.005852558034769806,90.86292850701255,90.56868464776328,0.7351112948527416,higher low
+Asset,BIL,2026-12-23,Neutral,50.0,0.003130650823058634,0.0,91.15759528083605,90.95208946079005,0.7899845659505206,positive 20d momentum; above EMA20; rising EMA20; higher low
+Asset,GLD,2026-12-23,Neutral,55.0,0.01800579238520572,0.014828718023860876,338.53875341692094,350.9391424327819,0.5562217423776258,positive 20d momentum; improving relative strength; positive relative strength; higher low
+Asset,DBC,2026-12-23,Weak / Downtrend,15.0,-0.020323807737948285,-0.02338126000014329,29.21619516625395,30.18858774614189,0.7628930705853783,improving relative strength
+Asset,VNQ,2026-12-23,Confirmed Leader,95.0,0.031227549359854168,0.02800921147583546,94.93935029815574,94.23767168151839,0.8352077548011935,positive 20d momentum; improving relative strength; positive relative strength; above EMA20; rising EMA20; higher low; 20d breakout
+Asset,IBIT,2026-12-23,Insufficient Data,,,,,,,Missing or invalid price history
+Country,SPY,2026-12-23,Early Watch,70.0,0.025118199332062385,0.009182998243148832,721.1508005399921,732.2019151707229,0.607992908383374,positive 20d momentum; improving relative strength; positive relative strength; above EMA20; rising EMA20
+Country,VGK,2026-12-23,Neutral,15.0,-0.001651325686060634,-0.01717040133256531,84.59880328521976,85.89175233704592,0.7189753327639108,above EMA20
+Country,EWJ,2026-12-23,Neutral,65.0,0.04114185213222843,0.024957567445232254,88.60088971044493,90.17925026762896,0.6812532649763707,positive 20d momentum; positive relative strength; above EMA20; rising EMA20; higher low
+Country,MCHI,2026-12-23,Neutral,70.0,0.028115798468971498,0.012134000465612527,46.78544825323963,48.01358193979323,0.9788364988814757,positive 20d momentum; improving relative strength; positive relative strength; above EMA20; higher low
+Country,EWY,2026-12-23,Neutral,65.0,0.10127841189324949,0.0841593197145789,126.3938484291589,131.31556531863956,0.5896485650478497,positive 20d momentum; positive relative strength; above EMA20; rising EMA20; higher low
+Country,INDA,2026-12-23,Insufficient Data,,,,,,,Missing or invalid price history
+Country,THD,2026-12-23,Neutral,40.0,0.011119499266655897,-0.004598095598242868,64.81155115013506,66.26740376758384,0.21001934388693697,positive 20d momentum; above EMA20; higher low
+Country,EEM,2026-12-23,Neutral,40.0,0.018516952891042493,0.002684366495286916,57.24609896078279,59.005248540480565,0.6087491253431907,positive 20d momentum; positive relative strength; higher low
+Country,EWT,2026-12-23,Weak / Downtrend,25.0,-0.022414821708756194,-0.037611134102549126,78.24896082054984,83.52798326254631,0.5283889934641726,improving relative strength; higher low
+Country,EWZ,2026-12-23,Neutral,70.0,0.06638098371553358,0.049804363161949805,29.97319679784965,31.543779399292006,0.47177735568442086,positive 20d momentum; improving relative strength; positive relative strength; above EMA20; higher low
+Country,VNM,2026-12-23,Weak / Downtrend,0.0,-0.06585076336160667,-0.08037187511495103,15.782990220288978,16.16402622218758,0.3952282862122824,No positive checks
+Sector,XLK,2026-12-23,Early Entry,80.0,0.06349327411320593,0.03743478050252902,162.59118748791036,168.24262805304843,0.5060306734099915,positive 20d momentum; improving relative strength; positive relative strength; above EMA20; rising EMA20; higher low
+Sector,XLF,2026-12-23,Neutral,15.0,-0.006661824044934095,-0.031001325893641796,55.118581053055344,55.583173426424274,0.5315937636386782,above EMA20
+Sector,XLE,2026-12-23,Neutral,30.0,0.024823751775314484,-0.0002872327863652213,60.578621199275474,61.744105845127656,0.698273726962495,positive 20d momentum; above EMA20
+Sector,XLV,2026-12-23,Neutral,15.0,-0.02293315016294739,-0.04687396002365252,179.6172520718717,178.8689820952217,0.5894112034879845,above EMA20
+Sector,XLI,2026-12-23,Neutral,65.0,0.046502831384312326,0.020860650085213095,165.1116862950507,166.30142520871712,0.6629523077910126,positive 20d momentum; positive relative strength; above EMA20; rising EMA20; higher low
+Sector,XLY,2026-12-23,Neutral,50.0,0.00802149910387917,-0.016677784317284505,116.85465413464317,116.4296150811506,0.710392637503386,positive 20d momentum; above EMA20; rising EMA20; higher low
+Sector,XLP,2026-12-23,Weak / Downtrend,10.0,-0.028491208234500798,-0.052295830472518734,88.7452021142719,88.19691494449768,0.44528610063972446,higher low
+Sector,XLU,2026-12-23,Neutral,40.0,0.007050452563551968,-0.017625037561798118,42.79929922940788,42.677320368024795,0.5742079130414302,positive 20d momentum; above EMA20; rising EMA20
+Sector,XLB,2026-12-23,Weak / Downtrend,0.0,-0.00902526646829771,-0.03330685751419393,49.548255982097366,50.17417485381226,0.5408894630368566,No positive checks
+Sector,XLRE,2026-12-23,Insufficient Data,,,,,,,Missing or invalid price history
+Sector,XLC,2026-12-23,Insufficient Data,,,,,,,Missing or invalid price history
