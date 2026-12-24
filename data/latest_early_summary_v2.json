@@ -1,74 +1,47 @@
 {
-  "asof": "2026-12-22",
+  "asof": "2026-12-23",
   "data_quality": {
     "last_price_dates": {
-      "BIL": "2026-12-21",
-      "DBC": "2026-12-21",
-      "EEM": "2026-12-21",
-      "EWJ": "2026-12-21",
-      "EWT": "2026-12-21",
-      "EWY": "2026-12-21",
-      "EWZ": "2026-12-21",
-      "GLD": "2026-12-21",
-      "IBIT": "2026-12-21",
-      "IEF": "2026-12-21",
-      "INDA": "2026-12-21",
-      "MCHI": "2026-12-21",
-      "SPY": "2026-12-21",
-      "THD": "2026-12-21",
-      "TLT": "2026-12-21",
-      "VGK": "2026-12-21",
-      "VNM": "2026-12-21",
-      "VNQ": "2026-12-21",
-      "VT": "2026-12-21",
-      "VXUS": "2026-12-21",
-      "XLB": "2026-12-21",
-      "XLC": "2026-12-21",
-      "XLE": "2026-12-21",
-      "XLF": "2026-12-21",
-      "XLI": "2026-12-21",
-      "XLK": "2026-12-21",
-      "XLP": "2026-12-21",
-      "XLRE": "2026-12-21",
-      "XLU": "2026-12-21",
-      "XLV": "2026-12-21",
-      "XLY": "2026-12-21"
+      "BIL": "2026-12-23",
+      "DBC": "2026-12-23",
+      "EEM": "2026-12-23",
+      "EWJ": "2026-12-23",
+      "EWT": "2026-12-23",
+      "EWY": "2026-12-23",
+      "EWZ": "2026-12-23",
+      "GLD": "2026-12-23",
+      "IBIT": "2026-12-22",
+      "IEF": "2026-12-23",
+      "INDA": "2026-12-22",
+      "MCHI": "2026-12-23",
+      "SPY": "2026-12-23",
+      "THD": "2026-12-23",
+      "TLT": "2026-12-23",
+      "VGK": "2026-12-23",
+      "VNM": "2026-12-23",
+      "VNQ": "2026-12-23",
+      "VT": "2026-12-23",
+      "VXUS": "2026-12-23",
+      "XLB": "2026-12-23",
+      "XLC": "2026-12-22",
+      "XLE": "2026-12-23",
+      "XLF": "2026-12-23",
+      "XLI": "2026-12-23",
+      "XLK": "2026-12-23",
+      "XLP": "2026-12-23",
+      "XLRE": "2026-12-22",
+      "XLU": "2026-12-23",
+      "XLV": "2026-12-23",
+      "XLY": "2026-12-23"
     },
     "missing_latest_prices": [
-      "BIL",
-      "DBC",
-      "EEM",
-      "EWJ",
-      "EWT",
-      "EWY",
-      "EWZ",
-      "GLD",
       "IBIT",
-      "IEF",
       "INDA",
-      "MCHI",
-      "SPY",
-      "THD",
-      "TLT",
-      "VGK",
-      "VNM",
-      "VNQ",
-      "VT",
-      "VXUS",
-      "XLB",
       "XLC",
-      "XLE",
-      "XLF",
-      "XLI",
-      "XLK",
-      "XLP",
-      "XLRE",
-      "XLU",
-      "XLV",
-      "XLY"
+      "XLRE"
     ]
   },
-  "generated_utc": "2026-12-23T03:40:24.284245+00:00",
+  "generated_utc": "2026-12-24T03:39:46.924717+00:00",
   "mode": "SHADOW_ONLY_NO_ORDERS_NO_LINE",
   "country_universe": [
     "SPY",
@@ -85,124 +58,21 @@
   ],
   "bitcoin_proxy": "IBIT",
   "signal_counts": {
-    "Insufficient Data": 31
+    "Neutral": 16,
+    "Weak / Downtrend": 7,
+    "Insufficient Data": 4,
+    "Early Watch": 2,
+    "Confirmed Leader": 1,
+    "Early Entry": 1
   },
   "insufficient_data": [
-    {
-      "Group": "Asset",
-      "Ticker": "SPY"
-    },
-    {
-      "Group": "Asset",
-      "Ticker": "VXUS"
-    },
-    {
-      "Group": "Asset",
-      "Ticker": "TLT"
-    },
-    {
-      "Group": "Asset",
-      "Ticker": "IEF"
-    },
-    {
-      "Group": "Asset",
-      "Ticker": "BIL"
-    },
-    {
-      "Group": "Asset",
-      "Ticker": "GLD"
-    },
-    {
-      "Group": "Asset",
-      "Ticker": "DBC"
-    },
-    {
-      "Group": "Asset",
-      "Ticker": "VNQ"
-    },
     {
       "Group": "Asset",
       "Ticker": "IBIT"
     },
     {
       "Group": "Country",
-      "Ticker": "SPY"
-    },
-    {
-      "Group": "Country",
-      "Ticker": "VGK"
-    },
-    {
-      "Group": "Country",
-      "Ticker": "EWJ"
-    },
-    {
-      "Group": "Country",
-      "Ticker": "MCHI"
-    },
-    {
-      "Group": "Country",
-      "Ticker": "EWY"
-    },
-    {
-      "Group": "Country",
       "Ticker": "INDA"
-    },
-    {
-      "Group": "Country",
-      "Ticker": "THD"
-    },
-    {
-      "Group": "Country",
-      "Ticker": "EEM"
-    },
-    {
-      "Group": "Country",
-      "Ticker": "EWT"
-    },
-    {
-      "Group": "Country",
-      "Ticker": "EWZ"
-    },
-    {
-      "Group": "Country",
-      "Ticker": "VNM"
-    },
-    {
-      "Group": "Sector",
-      "Ticker": "XLK"
-    },
-    {
-      "Group": "Sector",
-      "Ticker": "XLF"
-    },
-    {
-      "Group": "Sector",
-      "Ticker": "XLE"
-    },
-    {
-      "Group": "Sector",
-      "Ticker": "XLV"
-    },
-    {
-      "Group": "Sector",
-      "Ticker": "XLI"
-    },
-    {
-      "Group": "Sector",
-      "Ticker": "XLY"
-    },
-    {
-      "Group": "Sector",
-      "Ticker": "XLP"
-    },
-    {
-      "Group": "Sector",
-      "Ticker": "XLU"
-    },
-    {
-      "Group": "Sector",
-      "Ticker": "XLB"
     },
     {
       "Group": "Sector",
@@ -215,7 +85,12 @@
   ],
   "event_count": 0,
   "hybrid_status_counts": {
-    "Insufficient Data": 31
+    "Early Watch": 9,
+    "Neutral": 9,
+    "Weak / Downtrend": 7,
+    "Insufficient Data": 4,
+    "Confirmed Leader": 1,
+    "Early Entry": 1
   },
   "qualified_countries": []
 }
