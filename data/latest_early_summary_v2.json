@@ -1,47 +1,42 @@
 {
-  "asof": "2026-12-23",
+  "asof": "2026-12-24",
   "data_quality": {
     "last_price_dates": {
-      "BIL": "2026-12-23",
-      "DBC": "2026-12-23",
-      "EEM": "2026-12-23",
-      "EWJ": "2026-12-23",
-      "EWT": "2026-12-23",
-      "EWY": "2026-12-23",
-      "EWZ": "2026-12-23",
-      "GLD": "2026-12-23",
-      "IBIT": "2026-12-22",
-      "IEF": "2026-12-23",
-      "INDA": "2026-12-22",
-      "MCHI": "2026-12-23",
-      "SPY": "2026-12-23",
-      "THD": "2026-12-23",
-      "TLT": "2026-12-23",
-      "VGK": "2026-12-23",
-      "VNM": "2026-12-23",
-      "VNQ": "2026-12-23",
-      "VT": "2026-12-23",
-      "VXUS": "2026-12-23",
-      "XLB": "2026-12-23",
-      "XLC": "2026-12-22",
-      "XLE": "2026-12-23",
-      "XLF": "2026-12-23",
-      "XLI": "2026-12-23",
-      "XLK": "2026-12-23",
-      "XLP": "2026-12-23",
-      "XLRE": "2026-12-22",
-      "XLU": "2026-12-23",
-      "XLV": "2026-12-23",
-      "XLY": "2026-12-23"
+      "BIL": "2026-12-24",
+      "DBC": "2026-12-24",
+      "EEM": "2026-12-24",
+      "EWJ": "2026-12-24",
+      "EWT": "2026-12-24",
+      "EWY": "2026-12-24",
+      "EWZ": "2026-12-24",
+      "GLD": "2026-12-24",
+      "IBIT": "2026-12-24",
+      "IEF": "2026-12-24",
+      "INDA": "2026-12-24",
+      "MCHI": "2026-12-24",
+      "SPY": "2026-12-24",
+      "THD": "2026-12-24",
+      "TLT": "2026-12-24",
+      "VGK": "2026-12-24",
+      "VNM": "2026-12-24",
+      "VNQ": "2026-12-24",
+      "VT": "2026-12-24",
+      "VXUS": "2026-12-24",
+      "XLB": "2026-12-24",
+      "XLC": "2026-12-24",
+      "XLE": "2026-12-24",
+      "XLF": "2026-12-24",
+      "XLI": "2026-12-24",
+      "XLK": "2026-12-24",
+      "XLP": "2026-12-24",
+      "XLRE": "2026-12-24",
+      "XLU": "2026-12-24",
+      "XLV": "2026-12-24",
+      "XLY": "2026-12-24"
     },
-    "missing_latest_prices": [
-      "IBIT",
-      "INDA",
-      "XLC",
-      "XLRE"
-    ]
+    "missing_latest_prices": []
   },
-  "generated_utc": "2026-12-24T03:39:46.924717+00:00",
+  "generated_utc": "2026-12-25T03:19:52.995831+00:00",
   "mode": "SHADOW_ONLY_NO_ORDERS_NO_LINE",
   "country_universe": [
     "SPY",
@@ -58,39 +53,23 @@
   ],
   "bitcoin_proxy": "IBIT",
   "signal_counts": {
-    "Neutral": 16,
+    "Neutral": 17,
     "Weak / Downtrend": 7,
-    "Insufficient Data": 4,
-    "Early Watch": 2,
-    "Confirmed Leader": 1,
-    "Early Entry": 1
+    "Early Entry": 4,
+    "Confirmed Leader": 3
   },
-  "insufficient_data": [
-    {
-      "Group": "Asset",
-      "Ticker": "IBIT"
-    },
-    {
-      "Group": "Country",
-      "Ticker": "INDA"
-    },
-    {
-      "Group": "Sector",
-      "Ticker": "XLRE"
-    },
-    {
-      "Group": "Sector",
-      "Ticker": "XLC"
-    }
-  ],
-  "event_count": 0,
+  "insufficient_data": [],
+  "event_count": 3,
   "hybrid_status_counts": {
-    "Early Watch": 9,
-    "Neutral": 9,
+    "Neutral": 12,
     "Weak / Downtrend": 7,
-    "Insufficient Data": 4,
-    "Confirmed Leader": 1,
-    "Early Entry": 1
+    "Early Watch": 6,
+    "Early Entry": 4,
+    "Confirmed Leader": 2
   },
-  "qualified_countries": []
+  "qualified_countries": [
+    "SPY",
+    "EWZ",
+    "MCHI"
+  ]
 }
