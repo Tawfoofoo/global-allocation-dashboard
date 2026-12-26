@@ -36,7 +36,7 @@
     },
     "missing_latest_prices": []
   },
-  "generated_utc": "2026-12-25T03:19:52.995831+00:00",
+  "generated_utc": "2026-12-26T03:17:30.642922+00:00",
   "mode": "SHADOW_ONLY_NO_ORDERS_NO_LINE",
   "country_universe": [
     "SPY",
@@ -59,7 +59,7 @@
     "Confirmed Leader": 3
   },
   "insufficient_data": [],
-  "event_count": 3,
+  "event_count": 0,
   "hybrid_status_counts": {
     "Neutral": 12,
     "Weak / Downtrend": 7,
