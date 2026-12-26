@@ -2,7 +2,7 @@
   "asof": "2026-12-24",
   "rotation_asof": "2026-12-24",
   "rotation_lag_sessions": 0,
-  "generated_utc": "2026-12-25T07:32:02.090770+00:00",
+  "generated_utc": "2026-12-26T07:05:44.741161+00:00",
   "regime": "Neutral",
   "target": {
     "VT": 45,
@@ -15,14 +15,14 @@
     "status": "measured",
     "start": "2025-12-24",
     "end": "2026-12-24",
-    "annual_volatility_pct": 9.538951762900865,
-    "max_drawdown_pct": -8.12291413322692,
+    "annual_volatility_pct": 9.538950721109437,
+    "max_drawdown_pct": -8.122912856882591,
     "variance_share_pct": {
-      "VT": 73.22189408565201,
-      "BND": 3.582118612927615,
-      "GLD": 23.54246907960657,
-      "BIL": -0.01730211621793051,
-      "DBC": -0.32917966196827003
+      "VT": 73.22194902998768,
+      "BND": 3.5820858462726424,
+      "GLD": 23.542463770690304,
+      "BIL": -0.017319091450251248,
+      "DBC": -0.32917955550036593
     }
   },
   "signal_type": "PRICE_BASED_ROTATION",
