@@ -1,3 +1,2 @@
 Group,Ticker,Previous,Current,Event
-Country,MCHI,Early Entry,Neutral,Failed Reversal
-Country,EWZ,Early Entry,Neutral,Failed Reversal
+Asset,VNQ,Confirmed Leader,Early Entry,New Early Entry
