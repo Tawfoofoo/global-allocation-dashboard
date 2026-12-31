@@ -1,1 +1,2 @@
 Group,Ticker,AsOf,Signal,SignalScore,ShortReturn5,ShortReturn20,MediumReturn60,RelativeStrength20,RelativeStrength60,HybridScore,HybridStatus,MissingChecks
+Country,THD,2026-12-30,Early Entry,80,0.01631518452636227,0.007363977327605076,-0.0631008132755072,0.029474895600209106,0.006893097464141906,85,Early Entry,60d positive
