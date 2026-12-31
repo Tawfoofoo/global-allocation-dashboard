@@ -1,2 +1,5 @@
 Group,Ticker,Previous,Current,Event
-Asset,VNQ,Confirmed Leader,Early Entry,New Early Entry
+Asset,VXUS,Early Watch,Weak / Downtrend,Failed Reversal
+Country,EWJ,Neutral,Early Entry,New Early Entry
+Country,MCHI,Weak / Downtrend,Early Entry,New Early Entry
+Country,THD,Neutral,Early Entry,New Early Entry
