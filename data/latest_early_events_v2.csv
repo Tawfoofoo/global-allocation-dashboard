@@ -1,5 +1,7 @@
 Group,Ticker,Previous,Current,Event
-Asset,VXUS,Early Watch,Weak / Downtrend,Failed Reversal
-Country,EWJ,Neutral,Early Entry,New Early Entry
-Country,MCHI,Weak / Downtrend,Early Entry,New Early Entry
-Country,THD,Neutral,Early Entry,New Early Entry
+Asset,SPY,Early Watch,Weak / Downtrend,Failed Reversal
+Asset,VNQ,Early Entry,Neutral,Failed Reversal
+Country,SPY,Early Watch,Neutral,Failed Reversal
+Sector,XLK,Early Entry,Neutral,Failed Reversal
+Sector,XLF,Early Watch,Weak / Downtrend,Failed Reversal
+Sector,XLV,Early Watch,Weak / Downtrend,Failed Reversal
